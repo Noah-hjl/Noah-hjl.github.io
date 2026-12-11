@@ -1,11 +1,8 @@
-<!-- Author: Jialei.He | Editor: Jialei.He -->
 # Jialei He
 
-Personal academic homepage: coursework, medical imaging research, education,
-research experience, internships, and part-time work.
+Personal academic homepage covering education, research projects, professional
+experience, and skills.
 
-[Visit the homepage](https://noah-hjl.github.io/)
-
-![Personal homepage preview](assets/screenshot.jpg)
+[Visit the homepage](https://jialei.mnilab.cn/)
 
 Built with HTML and CSS and hosted on GitHub Pages.
